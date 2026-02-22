@@ -28,6 +28,6 @@ Proyek ini dibangun menggunakan Python dengan library utama:
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/USERNAME_KAMU/beijing-pm25-regression.git](https://github.com/USERNAME_KAMU/beijing-pm25-regression.git)
+   git clone [https://github.com/AlfaKhoirin/beijing-pm25-regression.git](https://github.com/AlfaKhoirin/beijing-pm25-regression.git)
    cd beijing-pm25-regression
    ```
